@@ -1,0 +1,6 @@
+{
+  "name": "Project Chameleon - Carbon-Aware Microservice Migration",
+  "description": "A carbon-aware microservice migration system that decides whether to migrate workloads to cleaner energy data centers and explains decisions in plain language using real grid carbon intensity data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
