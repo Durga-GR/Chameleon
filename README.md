@@ -6,6 +6,25 @@ Project Chameleon is an intelligent, carbon-aware workload orchestration and mig
 
 ---
 
+## 📸 Screenshots
+
+### Dashboard Overview
+Real-time global grid topology, operator weight dial, 24h diurnal timeline, fleet carbon delta, and the microservice fleet grid.
+
+![Dashboard Overview](./assets/dashboard-overview.png)
+
+### Add Microservice Modal
+Add custom workloads to the fleet with configurable image size, egress rate, category, and datacenter — disruption cost is derived live.
+
+![Add Microservice Modal](./assets/add-microservice-modal.png)
+
+### Live Carbon Data Updates
+The dashboard reflects live carbon intensity fluctuations across regions as the simulation runs.
+
+![Dashboard Live Update](./assets/dashboard-live-update.png)
+
+---
+
 ## 🌟 Key Capabilities & Features
 
 ### 1. Spatial-Temporal Carbon Tracking Engine
@@ -70,8 +89,8 @@ project-chameleon/
 │   ├── App.tsx              # Root application dashboard
 │   └── index.css            # Tailwind CSS styling & theme palettes
 ├── server.ts                # Express backend entry point with Vite middleware
-├── vercel.json              # Vercel deployment configuration
-└── package.json             # Dependencies & build scripts
+├── vercel.json               # Vercel deployment configuration
+└── package.json              # Dependencies & build scripts
 ```
 
 ---
@@ -153,4 +172,3 @@ CMD ["npm", "run", "start"]
 
 ## 📜 License
 This project is open source and available under the MIT License.
-
